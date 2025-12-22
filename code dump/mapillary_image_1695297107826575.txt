@@ -1,0 +1,38 @@
+MAPILLARY IMAGE METADATA
+============================================================
+Image ID: 1695297107826575
+Time: 2025-12-17 14:53:59.416679
+Status code: 200
+
+FULL JSON RESPONSE:
+------------------------------------------------------------
+{
+  "id": "1695297107826575",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      105.8633637,
+      20.9968518
+    ]
+  },
+  "computed_geometry": {
+    "type": "Point",
+    "coordinates": [
+      105.86328753077,
+      20.996773945841
+    ]
+  },
+  "captured_at": 1757830256540,
+  "sequence": "InLzjbvgSiCwsU62BEeO51",
+  "altitude": 12.7199,
+  "compass_angle": 131,
+  "is_pano": false,
+  "quality_score": 0,
+  "thumb_256_url": "https://scontent.fhan12-1.fna.fbcdn.net/m1/v/t6/An9oN6LJdYtf82OKUN-TeD_rXjRQQ_6lx-TT6K2DCZM-4-aa1y1LXaL_DCLYUuJoQ5wAPogcFsjB1v6nL9lbt4V5AGwplhq7xh2r5jZzEyKwx-SUYkRPLeYNmq7Ac0RhQTyS6-PumvUw8KmaZB_xk_k?stp=s256x192&edm=ALXxkZ8EAAAA&_nc_gid=oRFwdz2OBB3R-Qo2kdefJA&_nc_oc=AdmhnRFuRI6ALyHFcg9XHgvNVURp5YZYXaa0Xmmc6ilKsWaVRo7rC_niWjLY-z_nlUA&ccb=10-5&oh=00_Afmr3fKS2k0YotLkN05obKwBlO1zaabT8d8EiZiz4XkJtQ&oe=6969D901&_nc_sid=201bca",
+  "thumb_1024_url": "https://scontent.fhan12-1.fna.fbcdn.net/m1/v/t6/An9oN6LJdYtf82OKUN-TeD_rXjRQQ_6lx-TT6K2DCZM-4-aa1y1LXaL_DCLYUuJoQ5wAPogcFsjB1v6nL9lbt4V5AGwplhq7xh2r5jZzEyKwx-SUYkRPLeYNmq7Ac0RhQTyS6-PumvUw8KmaZB_xk_k?stp=s1024x770&edm=ALXxkZ8EAAAA&_nc_gid=oRFwdz2OBB3R-Qo2kdefJA&_nc_oc=AdmhnRFuRI6ALyHFcg9XHgvNVURp5YZYXaa0Xmmc6ilKsWaVRo7rC_niWjLY-z_nlUA&ccb=10-5&oh=00_AflEGFGzjLBV_FGDIHQDkRqVxqBlanRR3XNUNhQrkA83mA&oe=6969D901&_nc_sid=201bca",
+  "thumb_2048_url": "https://scontent.fhan12-1.fna.fbcdn.net/m1/v/t6/An9oN6LJdYtf82OKUN-TeD_rXjRQQ_6lx-TT6K2DCZM-4-aa1y1LXaL_DCLYUuJoQ5wAPogcFsjB1v6nL9lbt4V5AGwplhq7xh2r5jZzEyKwx-SUYkRPLeYNmq7Ac0RhQTyS6-PumvUw8KmaZB_xk_k?stp=s2048x1540&edm=ALXxkZ8EAAAA&_nc_gid=oRFwdz2OBB3R-Qo2kdefJA&_nc_oc=AdmhnRFuRI6ALyHFcg9XHgvNVURp5YZYXaa0Xmmc6ilKsWaVRo7rC_niWjLY-z_nlUA&ccb=10-5&oh=00_AfkxHKJa92ffqllTwOrriCgdx9WLIXJi4vkYTZ2myN_mhg&oe=6969D901&_nc_sid=201bca",
+  "creator": {
+    "username": "hn_front_1",
+    "id": "1697992550773727"
+  }
+}
